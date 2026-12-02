@@ -1,0 +1,38 @@
+# Decisions and justifications
+
+Every deviation from the paper (Murphy, Laurence & Allard, Nat. Commun. 2021) or from the authors'
+released code, with the reason. This table is reproduced as Section 7 of the report
+(`report/BTP_report.pdf`); the notebook and cell that implements each decision is named in the last column.
+
+| ID | What we did differently | Why | Where |
+|---|---|---|---|
+| D-01 | Re-implemented the method in plain PyTorch as five self-contained notebooks instead of running the authors' `dynalearn` package. | The released launchers import a `scripts/sources/` directory that is not in the archive; the package pins `torch_geometric ≥ 1.6.3` / `sklearn` from 2021 and targets a SLURM cluster. A compact re-implementation can be read, defended and run end to end. | all notebooks |
+| D-02 | Aggregation written with `index_add_` (scatter-add), no `torch_geometric`. | Eq. 12 is an unnormalised sum over the edge list; a scatter-add implements it exactly and removes a heavy, version-sensitive dependency. | 02, `AttentionAggregation.forward` |
+| D-03 | Multi-head attention with per-head affine + ReLU maps and head **concatenation** before the output MLP. | This is the authors' released configuration (`concat=True`, `linear_source/linear_target` in `DynamicsGATConv`). Table 1's `Linear(32,32)` first output layer suggests mean-pooling the heads; concatenation is more expressive and is what the code does. Our parameter counts (8,676 / 8,676 / 17,256 / 30,183) therefore differ from Table 1 (6,698 / 6,698 / 11,188 / 99,883). | 02, `ContagionGNN` |
+| D-04 | Importance weights keyed on the full summary (x_i, ℓ_i) — the counts of neighbours in every state. | This is Eqs. 15–16 of the paper. The released default `weight_type="state"` keys on (x_i, k_i) only; we follow the text. | 01, `discrete_importance_weights` |
+| D-05 | “Poisson networks” = G(N, p) with p = ⟨k⟩/(N−1). | For N = 2000 the degree distribution of G(N, p) is Poisson(⟨k⟩) to excellent accuracy; the authors' configuration-model construction with a truncated Poisson sequence adds complexity without changing the result. | 04, settings cell |
+| D-06 | Bifurcation sweeps: 30 values of ⟨k⟩, 5 (stochastic) / 10 (metapopulation) networks per value, T = 1000, N = 2000. | The authors used 50–60 values with 5 / 20 samples. Halving the grid keeps the eight sweeps under one CPU-hour in total while resolving the transitions. The authors' adaptive-initial-condition continuation is reproduced so both branches of the discontinuous transitions are followed. | 04, settings cell and `sweep` |
+| D-07 | Metapopulation dynamics **without** the within-region term α(i_j, N_j) of Eq. 26. | The released `DeterministicEpidemics.infection` does not include it. With R₀ = 8.31 the self-term alone would make every isolated region infect itself completely, so the outbreak size could not vanish for sparse networks as in the paper's Fig. 3d. We follow the code; adding the term back is a one-line change in `MetaSIR.effective_rate`. | 01, `MetaSIR` |
+| D-08 | Metapopulation training set: 50 networks × 1000 nodes × 100 steps (values of the released `run-synthetic-continuous.py`) instead of 10 × 100 × 100 (Methods text). | We trained both during the first phase of the project. In our first bifurcation sweep (a deterministic seed of 10⁻⁶ infected in *every* region) the 10 × 100 model produced no outbreak for ⟨k⟩ < 1 while the ground truth did; with the authors' stochastic seeding (used in the final figures) both models follow the truth and the larger one is slightly closer at the transition (0.055 vs 0.036 against GT 0.161 at ⟨k⟩ = 1.04; 0.603 vs 0.545 against 0.610 at 1.56). The 50 × 1000 run costs 9 min and is the more faithful reading of what produced Fig. 3d; it is the one the notebooks run. | 01, settings cell |
+| D-09 | Complex-contagion parameters (η, β) = (6, 0.08) (released `DynamicsConfig.plancksis`) instead of (8, 0.06) (Methods text). | The paper's figures were produced with the code values: Fig. 1b peaks at ℓ ≈ 17 = 2.82 × 6 (with η = 8 it would peak at 23) and its recovery line is at 0.08; the Fig. 3b transition near ⟨k⟩ = 4 appears only with (6, 0.08) — with (8, 0.06) our ground-truth simulations place it at ⟨k⟩ ≈ 5.2–5.5. Both were trained in the first phase of the project (the (8, 0.06) models reach r = 0.9996 / 0.9998); the notebooks run (6, 0.08). | 01, settings cell |
+| D-10 | Spain COVID-19 dataset rebuilt from the raw files. | Three defects of the released processed file (misaligned province order, `NC` in place of Zamora, population array equal to the cases); see report Section 5.2. | 05, data cells |
+| D-11 | Stochastic dynamics trained on the *observed* next states; metapopulation on the true fractions. | As stated in the paper's “Training settings”. | 01, `generate_discrete` / `generate_continuous` |
+| D-12 | Importance weights normalised per snapshot (one snapshot = one batch). | Eq. 6 normalises over the whole training set; the authors' `weighted_cross_entropy` normalises per batch. With batches of 1000 nodes the two are nearly identical. | 02, `weighted_cross_entropy` |
+| D-13 | **No reduction** of N, T, epochs or heads for the synthetic models. | The pilot measured 1.8 ms per optimisation step; the full protocol costs 9–13 min per model on one CPU core. `QUICK_MODE` exists only for demonstrations and is off by default. | all notebooks, settings cell |
+| D-14 | COVID incidence standardised with the in-sample mean and std; population log-standardised; mobility weights log-standardised per layer. | The authors use a `BatchNormalizer` with the same role; a fixed, documented scaling lets us report forecasts in cases. An earlier run that divided by the mean national incidence only gave r = 0.94 / 0.93 for the GNN; standardising improved the in-sample fit to 0.98. | 05, feature cell |
+| D-15 | COVID validation: 20 % of nodes per day drawn ∝ w; test = last 100 days; L = 5 (7 for KP-GNN); λ = 0.5 (0 for KP-GNN); weight decay 10⁻⁴ (10⁻⁵); 200 epochs, lr halved every 20. | Exactly the paper's “Training” paragraph. | 05, settings cell |
+| D-16 | A naive persistence forecast added to Table 3. | Not in the paper; added as an honest yardstick for one-step-ahead r. | 05, metrics cell |
+| D-17 | All figures and tables are produced by the notebooks from their own saved results. | Guarantees every number in the report and in the slides comes from an executed run. | 03, 04, 05 |
+| D-18 | Every model is trained on a single CPU thread (`torch.set_num_threads(1)`). | Makes every result bit-for-bit reproducible. Multi-threaded runs of the same code are not reproducible even with the same thread count and differ in the fourth decimal of r (report Section 8). | 02 and 05, settings cell |
+
+## How the numbers were produced
+
+* All results in `notebooks/outputs/` come from one top-to-bottom execution of the five notebooks with
+  the default (full) settings, `QUICK_MODE = False`, one CPU thread, fixed seeds.
+* Datasets regenerated by notebook 01 are bit-identical to the ones used for training (checked with
+  checksums after a fresh run); the SIS checkpoints are bit-identical to the first phase of the project.
+* Models of the first phase that had been trained with 2–3 threads (complex, interacting, metapopulation)
+  were retrained single-threaded for the notebooks, which moves their r by at most 4.5 × 10⁻⁴ and changes
+  the complex-contagion bifurcation diagram (report Section 8).
+* Wall-clock on an Apple M-series CPU: notebook 01 ≈ 5 min, 02 ≈ 1.5 h (≈ 2 h with the ablations),
+  03 seconds, 04 ≈ 1 h, 05 ≈ 20 min; per-model training times are in `report/tables/runtimes.md`.
