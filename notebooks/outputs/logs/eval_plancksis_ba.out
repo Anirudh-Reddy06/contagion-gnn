@@ -1,0 +1,9 @@
+sis          8676 parameters
+plancksis    8676 parameters
+sissis      17256 parameters
+metasir     30183 parameters
+plancksis_ba: loaded trained model (best epoch 24, val loss 0.3338, trained in 9.0 min)
+saved outputs/figures/nb02_training_curves.png (+ .pdf)
+/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/02_model_and_training_v2.py:361: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); save_figure(fig, "nb02_training_curves"); plt.show()
+plancksis_ba: r = 0.99925 over 1489 configurations (13 s)

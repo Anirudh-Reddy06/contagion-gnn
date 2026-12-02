@@ -1,0 +1,17 @@
+sis          8676 parameters
+plancksis    8676 parameters
+sissis      17256 parameters
+metasir     30183 parameters
+/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/02_model_and_training_v2.py:359: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  axes[0, 0].legend()
+saved outputs/figures/nb02_training_curves.png (+ .pdf)
+sis_ba_lambda1: training 8676 parameters for 30 epochs on 1 network(s) x 10000 snapshots
+  epoch   1/30  train 0.4227  val 0.4474  lr 1.0e-03  (19 s)
+  epoch   5/30  train 0.4011  val 0.4180  lr 1.0e-03  (17 s)
+  epoch  10/30  train 0.4004  val 0.4185  lr 5.0e-04  (16 s)
+  epoch  15/30  train 0.3999  val 0.4176  lr 5.0e-04  (16 s)
+  epoch  20/30  train 0.3997  val 0.4169  lr 2.5e-04  (15 s)
+  epoch  25/30  train 0.3995  val 0.4168  lr 2.5e-04  (14 s)
+  epoch  30/30  train 0.3994  val 0.4169  lr 1.3e-04  (13 s)
+sis_ba_lambda1: done in 7.8 min, best epoch 13
+   sis_ba_lambda1: r = 0.99976

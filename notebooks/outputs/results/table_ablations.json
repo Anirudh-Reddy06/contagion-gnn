@@ -1,0 +1,37 @@
+[
+  {
+    "setting": "SIS, attention sum (paper)",
+    "r": 0.99959,
+    "hub_error": 0.0005587054628628201
+  },
+  {
+    "setting": "SIS, normalised mean",
+    "r": 0.79667,
+    "hub_error": 0.1931307010981842
+  },
+  {
+    "setting": "complex, attention sum (paper)",
+    "r": 0.99925,
+    "hub_error": 0.0008664344438180886
+  },
+  {
+    "setting": "complex, normalised mean",
+    "r": 0.72755,
+    "hub_error": 0.2924066447532592
+  },
+  {
+    "setting": "SIS, \u03bb = 0",
+    "r": 0.99956,
+    "hub_error": 0.00044223570747671726
+  },
+  {
+    "setting": "SIS, \u03bb = 0.5 (paper)",
+    "r": 0.99959,
+    "hub_error": 0.0005587054628628201
+  },
+  {
+    "setting": "SIS, \u03bb = 1",
+    "r": 0.99976,
+    "hub_error": 0.00029042837342192166
+  }
+]

@@ -1,0 +1,68 @@
+sissis_ba: sweeping 30 values of <k> in [3.1, 7.0]
+  [absorbing] <k> = 3.10   truth 0.001   GNN 0.043
+  [absorbing] <k> = 3.23   truth 0.001   GNN 0.045
+  [absorbing] <k> = 3.37   truth 0.001   GNN 0.045
+  [absorbing] <k> = 3.50   truth 0.001   GNN 0.050
+  [absorbing] <k> = 3.64   truth 0.001   GNN 0.051
+  [absorbing] <k> = 3.77   truth 0.001   GNN 0.056
+  [absorbing] <k> = 3.91   truth 0.001   GNN 0.064
+  [absorbing] <k> = 4.04   truth 0.001   GNN 0.069
+  [absorbing] <k> = 4.18   truth 0.001   GNN 0.088
+  [absorbing] <k> = 4.31   truth 0.001   GNN 0.139
+  [absorbing] <k> = 4.44   truth 0.001   GNN 0.220
+  [absorbing] <k> = 4.58   truth 0.001   GNN 0.285
+  [absorbing] <k> = 4.71   truth 0.001   GNN 0.313
+  [absorbing] <k> = 4.85   truth 0.001   GNN 0.366
+  [absorbing] <k> = 4.98   truth 0.001   GNN 0.401
+  [absorbing] <k> = 5.12   truth 0.001   GNN 0.429
+  [absorbing] <k> = 5.25   truth 0.001   GNN 0.443
+  [absorbing] <k> = 5.39   truth 0.003   GNN 0.488
+  [absorbing] <k> = 5.52   truth 0.001   GNN 0.507
+  [absorbing] <k> = 5.66   truth 0.003   GNN 0.520
+  [absorbing] <k> = 5.79   truth 0.114   GNN 0.541
+  [absorbing] <k> = 5.92   truth 0.590   GNN 0.563
+  [absorbing] <k> = 6.06   truth 0.603   GNN 0.575
+  [absorbing] <k> = 6.19   truth 0.616   GNN 0.590
+  [absorbing] <k> = 6.33   truth 0.631   GNN 0.603
+  [absorbing] <k> = 6.46   truth 0.646   GNN 0.616
+  [absorbing] <k> = 6.60   truth 0.664   GNN 0.635
+  [absorbing] <k> = 6.73   truth 0.665   GNN 0.639
+  [absorbing] <k> = 6.87   truth 0.673   GNN 0.646
+  [absorbing] <k> = 7.00   truth 0.683   GNN 0.659
+  [epidemic] <k> = 7.00   truth 0.691   GNN 0.664
+  [epidemic] <k> = 6.87   truth 0.673   GNN 0.646
+  [epidemic] <k> = 6.73   truth 0.667   GNN 0.635
+  [epidemic] <k> = 6.60   truth 0.653   GNN 0.623
+  [epidemic] <k> = 6.46   truth 0.637   GNN 0.609
+  [epidemic] <k> = 6.33   truth 0.626   GNN 0.593
+  [epidemic] <k> = 6.19   truth 0.617   GNN 0.589
+  [epidemic] <k> = 6.06   truth 0.596   GNN 0.571
+  [epidemic] <k> = 5.92   truth 0.592   GNN 0.565
+  [epidemic] <k> = 5.79   truth 0.559   GNN 0.536
+  [epidemic] <k> = 5.66   truth 0.547   GNN 0.521
+  [epidemic] <k> = 5.52   truth 0.528   GNN 0.507
+  [epidemic] <k> = 5.39   truth 0.508   GNN 0.489
+  [epidemic] <k> = 5.25   truth 0.471   GNN 0.455
+  [epidemic] <k> = 5.12   truth 0.440   GNN 0.424
+  [epidemic] <k> = 4.98   truth 0.404   GNN 0.399
+  [epidemic] <k> = 4.85   truth 0.357   GNN 0.368
+  [epidemic] <k> = 4.71   truth 0.328   GNN 0.323
+  [epidemic] <k> = 4.58   truth 0.063   GNN 0.259
+  [epidemic] <k> = 4.44   truth 0.001   GNN 0.181
+  [epidemic] <k> = 4.31   truth 0.001   GNN 0.125
+  [epidemic] <k> = 4.18   truth 0.001   GNN 0.077
+  [epidemic] <k> = 4.04   truth 0.001   GNN 0.080
+  [epidemic] <k> = 3.91   truth 0.001   GNN 0.058
+  [epidemic] <k> = 3.77   truth 0.001   GNN 0.056
+  [epidemic] <k> = 3.64   truth 0.001   GNN 0.052
+  [epidemic] <k> = 3.50   truth 0.001   GNN 0.049
+  [epidemic] <k> = 3.37   truth 0.001   GNN 0.046
+  [epidemic] <k> = 3.23   truth 0.001   GNN 0.045
+  [epidemic] <k> = 3.10   truth 0.001   GNN 0.043
+sissis_ba: done in 9.5 min
+saved outputs/figures/fig3_bifurcation.png (+ .pdf)
+/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py:608: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); save_figure(fig, fname); plt.show()
+model          branch      onset truth  onset GNN  mean |diff|  GNN floor
+sissis_ba      absorbing  5.789655172413793 4.310344827586206        0.067      0.231
+sissis_ba      epidemic   4.713793103448276 4.310344827586206        0.031      0.074

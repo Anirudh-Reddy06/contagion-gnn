@@ -1,0 +1,37 @@
+metasir_ba: sweeping 30 values of <k> in [0.01, 5.0]
+  <k> = 0.01   truth 0.000   GNN 0.000
+  <k> = 0.18   truth 0.004   GNN 0.000
+  <k> = 0.35   truth 0.007   GNN 0.000
+  <k> = 0.53   truth 0.013   GNN 0.000
+  <k> = 0.70   truth 0.027   GNN 0.000
+  <k> = 0.87   truth 0.051   GNN 0.010
+  <k> = 1.04   truth 0.161   GNN 0.088
+  <k> = 1.21   truth 0.353   GNN 0.315
+  <k> = 1.39   truth 0.506   GNN 0.484
+  <k> = 1.56   truth 0.610   GNN 0.603
+  <k> = 1.73   truth 0.709   GNN 0.704
+  <k> = 1.90   truth 0.766   GNN 0.763
+  <k> = 2.07   truth 0.817   GNN 0.815
+  <k> = 2.25   truth 0.852   GNN 0.850
+  <k> = 2.42   truth 0.885   GNN 0.884
+  <k> = 2.59   truth 0.907   GNN 0.906
+  <k> = 2.76   truth 0.922   GNN 0.921
+  <k> = 2.94   truth 0.932   GNN 0.931
+  <k> = 3.11   truth 0.945   GNN 0.945
+  <k> = 3.28   truth 0.956   GNN 0.956
+  <k> = 3.45   truth 0.962   GNN 0.961
+  <k> = 3.62   truth 0.969   GNN 0.969
+  <k> = 3.80   truth 0.975   GNN 0.974
+  <k> = 3.97   truth 0.979   GNN 0.978
+  <k> = 4.14   truth 0.982   GNN 0.981
+  <k> = 4.31   truth 0.987   GNN 0.986
+  <k> = 4.48   truth 0.988   GNN 0.988
+  <k> = 4.66   truth 0.991   GNN 0.991
+  <k> = 4.83   truth 0.992   GNN 0.992
+  <k> = 5.00   truth 0.994   GNN 0.994
+metasir_ba: done in 1.4 min
+saved outputs/figures/fig3_bifurcation.png (+ .pdf)
+/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py:608: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); save_figure(fig, fname); plt.show()
+model          branch      onset truth  onset GNN  mean |diff|  GNN floor
+metasir_ba     absorbing  1.0424137931034483 1.2144827586206897        0.008        0.0

@@ -1,0 +1,37 @@
+sis_ba: sweeping 30 values of <k> in [0.1, 7.0]
+  [absorbing] <k> = 0.10   truth 0.001   GNN 0.012
+  [absorbing] <k> = 0.34   truth 0.001   GNN 0.013
+  [absorbing] <k> = 0.58   truth 0.001   GNN 0.016
+  [absorbing] <k> = 0.81   truth 0.001   GNN 0.019
+  [absorbing] <k> = 1.05   truth 0.001   GNN 0.022
+  [absorbing] <k> = 1.29   truth 0.001   GNN 0.030
+  [absorbing] <k> = 1.53   truth 0.001   GNN 0.037
+  [absorbing] <k> = 1.77   truth 0.001   GNN 0.052
+  [absorbing] <k> = 2.00   truth 0.006   GNN 0.075
+  [absorbing] <k> = 2.24   truth 0.037   GNN 0.113
+  [absorbing] <k> = 2.48   truth 0.150   GNN 0.166
+  [absorbing] <k> = 2.72   truth 0.204   GNN 0.212
+  [absorbing] <k> = 2.96   truth 0.262   GNN 0.258
+  [absorbing] <k> = 3.19   truth 0.298   GNN 0.301
+  [absorbing] <k> = 3.43   truth 0.337   GNN 0.345
+  [absorbing] <k> = 3.67   truth 0.372   GNN 0.366
+  [absorbing] <k> = 3.91   truth 0.422   GNN 0.418
+  [absorbing] <k> = 4.14   truth 0.441   GNN 0.437
+  [absorbing] <k> = 4.38   truth 0.469   GNN 0.464
+  [absorbing] <k> = 4.62   truth 0.492   GNN 0.487
+  [absorbing] <k> = 4.86   truth 0.517   GNN 0.513
+  [absorbing] <k> = 5.10   truth 0.540   GNN 0.535
+  [absorbing] <k> = 5.33   truth 0.560   GNN 0.555
+  [absorbing] <k> = 5.57   truth 0.573   GNN 0.568
+  [absorbing] <k> = 5.81   truth 0.595   GNN 0.588
+  [absorbing] <k> = 6.05   truth 0.605   GNN 0.598
+  [absorbing] <k> = 6.29   truth 0.624   GNN 0.615
+  [absorbing] <k> = 6.52   truth 0.635   GNN 0.629
+  [absorbing] <k> = 6.76   truth 0.649   GNN 0.641
+  [absorbing] <k> = 7.00   truth 0.660   GNN 0.654
+sis_ba: done in 2.8 min
+saved outputs/figures/fig3_bifurcation.png (+ .pdf)
+/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py:608: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); save_figure(fig, fname); plt.show()
+model          branch      onset truth  onset GNN  mean |diff|  GNN floor
+sis_ba         absorbing  2.4793103448275864 2.241379310344828        0.006      0.039

@@ -1,0 +1,52 @@
+metasir_er: sweeping 30 values of <k> in [0.01, 5.0]
+  <k> = 0.01   truth 0.000   GNN 0.000
+  <k> = 0.18   truth 0.004   GNN 0.000
+  <k> = 0.35   truth 0.007   GNN 0.000
+  <k> = 0.53   truth 0.013   GNN 0.000
+  <k> = 0.70   truth 0.027   GNN 0.000
+  <k> = 0.87   truth 0.051   GNN 0.000
+  <k> = 1.04   truth 0.161   GNN 0.000
+  <k> = 1.21   truth 0.353   GNN 0.059
+  <k> = 1.39   truth 0.506   GNN 0.101
+  <k> = 1.56   truth 0.610   GNN 0.602
+  <k> = 1.73   truth 0.709   GNN 0.704
+  <k> = 1.90   truth 0.766   GNN 0.762
+  <k> = 2.07   truth 0.817   GNN 0.815
+  <k> = 2.25   truth 0.852   GNN 0.850
+  <k> = 2.42   truth 0.885   GNN 0.884
+  <k> = 2.59   truth 0.907   GNN 0.905
+  <k> = 2.76   truth 0.922   GNN 0.920
+  <k> = 2.94   truth 0.932   GNN 0.930
+  <k> = 3.11   truth 0.945   GNN 0.944
+  <k> = 3.28   truth 0.956   GNN 0.955
+  <k> = 3.45   truth 0.962   GNN 0.961
+  <k> = 3.62   truth 0.969   GNN 0.968
+  <k> = 3.80   truth 0.975   GNN 0.974
+  <k> = 3.97   truth 0.979   GNN 0.978
+  <k> = 4.14   truth 0.982   GNN 0.981
+  <k> = 4.31   truth 0.987   GNN 0.986
+  <k> = 4.48   truth 0.988   GNN 0.988
+  <k> = 4.66   truth 0.991   GNN 0.990
+  <k> = 4.83   truth 0.992   GNN 0.992
+  <k> = 5.00   truth 0.994   GNN 0.993
+metasir_er: done in 1.6 min
+Traceback (most recent call last):
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py", line 610, in <module>
+    plot_bifurcation("ba", "fig3_bifurcation", "Figure 3 – GNN trained on a BA network, simulated on Poisson networks with N = 2000")
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py", line 582, in plot_bifurcation
+    fig, axes = plt.subplots(1, len(dyns), figsize=(4.4 * len(dyns), 4.6))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/pyplot.py", line 1887, in subplots
+    axs = fig.subplots(nrows=nrows, ncols=ncols, sharex=sharex, sharey=sharey,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 925, in subplots
+    gs = self.add_gridspec(nrows, ncols, figure=self, **gridspec_kw)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 1608, in add_gridspec
+    gs = GridSpec(nrows=nrows, ncols=ncols, figure=self, **kwargs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/gridspec.py", line 364, in __init__
+    super().__init__(nrows, ncols,
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/gridspec.py", line 52, in __init__
+    raise ValueError(
+ValueError: Number of columns must be a positive integer, not 0

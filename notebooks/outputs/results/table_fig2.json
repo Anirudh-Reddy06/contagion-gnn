@@ -1,0 +1,74 @@
+[
+  {
+    "dynamics": "Simple (SIS)",
+    "network": "BA",
+    "configurations": 1489,
+    "r_gnn": 0.99959,
+    "r_mle": 0.98768,
+    "r_paper": 0.99936,
+    "diff_x1e4": 2.3
+  },
+  {
+    "dynamics": "Simple (SIS)",
+    "network": "ER",
+    "configurations": 156,
+    "r_gnn": 0.99998,
+    "r_mle": 0.99993,
+    "r_paper": 0.99981,
+    "diff_x1e4": 1.7
+  },
+  {
+    "dynamics": "Complex",
+    "network": "BA",
+    "configurations": 1489,
+    "r_gnn": 0.99925,
+    "r_mle": 0.99376,
+    "r_paper": 0.99944,
+    "diff_x1e4": -1.9
+  },
+  {
+    "dynamics": "Complex",
+    "network": "ER",
+    "configurations": 156,
+    "r_gnn": 0.99983,
+    "r_mle": 0.99993,
+    "r_paper": 0.9998,
+    "diff_x1e4": 0.3
+  },
+  {
+    "dynamics": "Interacting (SIS\u2013SIS)",
+    "network": "BA",
+    "configurations": 120343,
+    "r_gnn": 0.99934,
+    "r_mle": 0.72039,
+    "r_paper": 0.99935,
+    "diff_x1e4": -0.1
+  },
+  {
+    "dynamics": "Interacting (SIS\u2013SIS)",
+    "network": "ER",
+    "configurations": 5452,
+    "r_gnn": 0.99976,
+    "r_mle": 0.98291,
+    "r_paper": 0.99973,
+    "diff_x1e4": 0.3
+  },
+  {
+    "dynamics": "Metapopulation (SIR)",
+    "network": "BA",
+    "configurations": null,
+    "r_gnn": 0.99976,
+    "r_mle": null,
+    "r_paper": 0.99846,
+    "diff_x1e4": 13.0
+  },
+  {
+    "dynamics": "Metapopulation (SIR)",
+    "network": "ER",
+    "configurations": null,
+    "r_gnn": 0.99986,
+    "r_mle": null,
+    "r_paper": 0.99962,
+    "diff_x1e4": 2.4
+  }
+]

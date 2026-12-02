@@ -1,0 +1,82 @@
+plancksis_er: sweeping 30 values of <k> in [2.1, 6.0]
+  [absorbing] <k> = 2.10   truth 0.001   GNN 0.010
+  [absorbing] <k> = 2.23   truth 0.001   GNN 0.011
+  [absorbing] <k> = 2.37   truth 0.001   GNN 0.011
+  [absorbing] <k> = 2.50   truth 0.001   GNN 0.012
+  [absorbing] <k> = 2.64   truth 0.001   GNN 0.013
+  [absorbing] <k> = 2.77   truth 0.001   GNN 0.014
+  [absorbing] <k> = 2.91   truth 0.001   GNN 0.013
+  [absorbing] <k> = 3.04   truth 0.001   GNN 0.017
+  [absorbing] <k> = 3.18   truth 0.001   GNN 0.019
+  [absorbing] <k> = 3.31   truth 0.001   GNN 0.018
+  [absorbing] <k> = 3.44   truth 0.002   GNN 0.022
+  [absorbing] <k> = 3.58   truth 0.001   GNN 0.025
+  [absorbing] <k> = 3.71   truth 0.004   GNN 0.031
+  [absorbing] <k> = 3.85   truth 0.003   GNN 0.057
+  [absorbing] <k> = 3.98   truth 0.002   GNN 0.120
+  [absorbing] <k> = 4.12   truth 0.005   GNN 0.320
+  [absorbing] <k> = 4.25   truth 0.139   GNN 0.346
+  [absorbing] <k> = 4.39   truth 0.459   GNN 0.406
+  [absorbing] <k> = 4.52   truth 0.500   GNN 0.457
+  [absorbing] <k> = 4.66   truth 0.518   GNN 0.476
+  [absorbing] <k> = 4.79   truth 0.541   GNN 0.509
+  [absorbing] <k> = 4.92   truth 0.572   GNN 0.542
+  [absorbing] <k> = 5.06   truth 0.591   GNN 0.562
+  [absorbing] <k> = 5.19   truth 0.622   GNN 0.596
+  [absorbing] <k> = 5.33   truth 0.639   GNN 0.613
+  [absorbing] <k> = 5.46   truth 0.656   GNN 0.633
+  [absorbing] <k> = 5.60   truth 0.670   GNN 0.647
+  [absorbing] <k> = 5.73   truth 0.682   GNN 0.662
+  [absorbing] <k> = 5.87   truth 0.694   GNN 0.671
+  [absorbing] <k> = 6.00   truth 0.708   GNN 0.691
+  [epidemic] <k> = 6.00   truth 0.708   GNN 0.689
+  [epidemic] <k> = 5.87   truth 0.697   GNN 0.677
+  [epidemic] <k> = 5.73   truth 0.677   GNN 0.657
+  [epidemic] <k> = 5.60   truth 0.665   GNN 0.643
+  [epidemic] <k> = 5.46   truth 0.645   GNN 0.624
+  [epidemic] <k> = 5.33   truth 0.633   GNN 0.608
+  [epidemic] <k> = 5.19   truth 0.615   GNN 0.589
+  [epidemic] <k> = 5.06   truth 0.597   GNN 0.568
+  [epidemic] <k> = 4.92   truth 0.567   GNN 0.534
+  [epidemic] <k> = 4.79   truth 0.534   GNN 0.495
+  [epidemic] <k> = 4.66   truth 0.518   GNN 0.478
+  [epidemic] <k> = 4.52   truth 0.492   GNN 0.453
+  [epidemic] <k> = 4.39   truth 0.461   GNN 0.417
+  [epidemic] <k> = 4.25   truth 0.432   GNN 0.380
+  [epidemic] <k> = 4.12   truth 0.364   GNN 0.288
+  [epidemic] <k> = 3.98   truth 0.323   GNN 0.203
+  [epidemic] <k> = 3.85   truth 0.212   GNN 0.066
+  [epidemic] <k> = 3.71   truth 0.064   GNN 0.031
+  [epidemic] <k> = 3.58   truth 0.001   GNN 0.026
+  [epidemic] <k> = 3.44   truth 0.001   GNN 0.021
+  [epidemic] <k> = 3.31   truth 0.001   GNN 0.021
+  [epidemic] <k> = 3.18   truth 0.001   GNN 0.018
+  [epidemic] <k> = 3.04   truth 0.001   GNN 0.017
+  [epidemic] <k> = 2.91   truth 0.001   GNN 0.014
+  [epidemic] <k> = 2.77   truth 0.001   GNN 0.015
+  [epidemic] <k> = 2.64   truth 0.001   GNN 0.013
+  [epidemic] <k> = 2.50   truth 0.001   GNN 0.013
+  [epidemic] <k> = 2.37   truth 0.001   GNN 0.011
+  [epidemic] <k> = 2.23   truth 0.001   GNN 0.011
+  [epidemic] <k> = 2.10   truth 0.001   GNN 0.010
+plancksis_er: done in 5.6 min
+Traceback (most recent call last):
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py", line 610, in <module>
+    plot_bifurcation("ba", "fig3_bifurcation", "Figure 3 – GNN trained on a BA network, simulated on Poisson networks with N = 2000")
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py", line 582, in plot_bifurcation
+    fig, axes = plt.subplots(1, len(dyns), figsize=(4.4 * len(dyns), 4.6))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/pyplot.py", line 1887, in subplots
+    axs = fig.subplots(nrows=nrows, ncols=ncols, sharex=sharex, sharey=sharey,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 925, in subplots
+    gs = self.add_gridspec(nrows, ncols, figure=self, **gridspec_kw)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 1608, in add_gridspec
+    gs = GridSpec(nrows=nrows, ncols=ncols, figure=self, **kwargs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/gridspec.py", line 364, in __init__
+    super().__init__(nrows, ncols,
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/gridspec.py", line 52, in __init__
+    raise ValueError(
+ValueError: Number of columns must be a positive integer, not 0

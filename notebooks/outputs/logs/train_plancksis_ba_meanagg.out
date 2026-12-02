@@ -1,0 +1,19 @@
+sis          8676 parameters
+plancksis    8676 parameters
+sissis      17256 parameters
+metasir     30183 parameters
+/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/02_model_and_training_v2.py:359: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  axes[0, 0].legend()
+saved outputs/figures/nb02_training_curves.png (+ .pdf)
+/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/02_model_and_training_v2.py:361: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); save_figure(fig, "nb02_training_curves"); plt.show()
+plancksis_ba_meanagg: training 8676 parameters for 30 epochs on 1 network(s) x 10000 snapshots
+  epoch   1/30  train 0.3908  val 0.5090  lr 1.0e-03  (18 s)
+  epoch   5/30  train 0.3772  val 0.4990  lr 1.0e-03  (17 s)
+  epoch  10/30  train 0.3705  val 0.4905  lr 5.0e-04  (11 s)
+  epoch  15/30  train 0.3682  val 0.4881  lr 5.0e-04  (12 s)
+  epoch  20/30  train 0.3679  val 0.4873  lr 2.5e-04  (12 s)
+  epoch  25/30  train 0.3663  val 0.4855  lr 2.5e-04  (11 s)
+  epoch  30/30  train 0.3659  val 0.4847  lr 1.3e-04  (10 s)
+plancksis_ba_meanagg: done in 6.4 min, best epoch 28
+   plancksis_ba_meanagg: r = 0.72755

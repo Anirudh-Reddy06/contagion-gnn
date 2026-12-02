@@ -1,0 +1,52 @@
+sis_er: sweeping 30 values of <k> in [0.1, 7.0]
+  [absorbing] <k> = 0.10   truth 0.001   GNN 0.005
+  [absorbing] <k> = 0.34   truth 0.001   GNN 0.005
+  [absorbing] <k> = 0.58   truth 0.001   GNN 0.006
+  [absorbing] <k> = 0.81   truth 0.001   GNN 0.008
+  [absorbing] <k> = 1.05   truth 0.001   GNN 0.009
+  [absorbing] <k> = 1.29   truth 0.001   GNN 0.012
+  [absorbing] <k> = 1.53   truth 0.001   GNN 0.017
+  [absorbing] <k> = 1.77   truth 0.001   GNN 0.021
+  [absorbing] <k> = 2.00   truth 0.003   GNN 0.047
+  [absorbing] <k> = 2.24   truth 0.064   GNN 0.091
+  [absorbing] <k> = 2.48   truth 0.141   GNN 0.134
+  [absorbing] <k> = 2.72   truth 0.196   GNN 0.181
+  [absorbing] <k> = 2.96   truth 0.257   GNN 0.241
+  [absorbing] <k> = 3.19   truth 0.297   GNN 0.282
+  [absorbing] <k> = 3.43   truth 0.340   GNN 0.327
+  [absorbing] <k> = 3.67   truth 0.381   GNN 0.364
+  [absorbing] <k> = 3.91   truth 0.414   GNN 0.395
+  [absorbing] <k> = 4.14   truth 0.440   GNN 0.422
+  [absorbing] <k> = 4.38   truth 0.470   GNN 0.452
+  [absorbing] <k> = 4.62   truth 0.496   GNN 0.479
+  [absorbing] <k> = 4.86   truth 0.517   GNN 0.506
+  [absorbing] <k> = 5.10   truth 0.538   GNN 0.527
+  [absorbing] <k> = 5.33   truth 0.565   GNN 0.554
+  [absorbing] <k> = 5.57   truth 0.573   GNN 0.564
+  [absorbing] <k> = 5.81   truth 0.597   GNN 0.588
+  [absorbing] <k> = 6.05   truth 0.607   GNN 0.598
+  [absorbing] <k> = 6.29   truth 0.624   GNN 0.614
+  [absorbing] <k> = 6.52   truth 0.634   GNN 0.627
+  [absorbing] <k> = 6.76   truth 0.646   GNN 0.638
+  [absorbing] <k> = 7.00   truth 0.658   GNN 0.652
+sis_er: done in 2.8 min
+Traceback (most recent call last):
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py", line 610, in <module>
+    plot_bifurcation("ba", "fig3_bifurcation", "Figure 3 – GNN trained on a BA network, simulated on Poisson networks with N = 2000")
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/BTP_contagion_gnn/notebooks/outputs/logs/04_bifurcation.py", line 582, in plot_bifurcation
+    fig, axes = plt.subplots(1, len(dyns), figsize=(4.4 * len(dyns), 4.6))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/pyplot.py", line 1887, in subplots
+    axs = fig.subplots(nrows=nrows, ncols=ncols, sharex=sharex, sharey=sharey,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 925, in subplots
+    gs = self.add_gridspec(nrows, ncols, figure=self, **gridspec_kw)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/figure.py", line 1608, in add_gridspec
+    gs = GridSpec(nrows=nrows, ncols=ncols, figure=self, **kwargs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/gridspec.py", line 364, in __init__
+    super().__init__(nrows, ncols,
+  File "/Users/gondihar/.kiro/crew/workspace/BTP/.venv/lib/python3.12/site-packages/matplotlib/gridspec.py", line 52, in __init__
+    raise ValueError(
+ValueError: Number of columns must be a positive integer, not 0

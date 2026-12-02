@@ -1,0 +1,98 @@
+[
+  {
+    "model": "sis_ba",
+    "branch": "absorbing",
+    "truth_onset": 2.4793103448275864,
+    "gnn_onset": 2.241379310344828,
+    "mean_abs_diff_active": 0.006,
+    "gnn_floor_extinct": 0.039
+  },
+  {
+    "model": "sis_er",
+    "branch": "absorbing",
+    "truth_onset": 2.4793103448275864,
+    "gnn_onset": 2.4793103448275864,
+    "mean_abs_diff_active": 0.013,
+    "gnn_floor_extinct": 0.015
+  },
+  {
+    "model": "plancksis_ba",
+    "branch": "absorbing",
+    "truth_onset": 4.251724137931035,
+    "gnn_onset": 3.8482758620689657,
+    "mean_abs_diff_active": 0.05,
+    "gnn_floor_extinct": 0.078
+  },
+  {
+    "model": "plancksis_ba",
+    "branch": "epidemic",
+    "truth_onset": 3.8482758620689657,
+    "gnn_onset": 3.8482758620689657,
+    "mean_abs_diff_active": 0.047,
+    "gnn_floor_extinct": 0.041
+  },
+  {
+    "model": "plancksis_er",
+    "branch": "absorbing",
+    "truth_onset": 4.251724137931035,
+    "gnn_onset": 3.9827586206896552,
+    "mean_abs_diff_active": 0.042,
+    "gnn_floor_extinct": 0.045
+  },
+  {
+    "model": "plancksis_er",
+    "branch": "epidemic",
+    "truth_onset": 3.8482758620689657,
+    "gnn_onset": 3.9827586206896552,
+    "mean_abs_diff_active": 0.045,
+    "gnn_floor_extinct": 0.016
+  },
+  {
+    "model": "sissis_ba",
+    "branch": "absorbing",
+    "truth_onset": 5.789655172413793,
+    "gnn_onset": 4.310344827586206,
+    "mean_abs_diff_active": 0.067,
+    "gnn_floor_extinct": 0.231
+  },
+  {
+    "model": "sissis_ba",
+    "branch": "epidemic",
+    "truth_onset": 4.713793103448276,
+    "gnn_onset": 4.310344827586206,
+    "mean_abs_diff_active": 0.031,
+    "gnn_floor_extinct": 0.074
+  },
+  {
+    "model": "sissis_er",
+    "branch": "absorbing",
+    "truth_onset": 5.924137931034483,
+    "gnn_onset": 5.251724137931035,
+    "mean_abs_diff_active": 0.058,
+    "gnn_floor_extinct": 0.094
+  },
+  {
+    "model": "sissis_er",
+    "branch": "epidemic",
+    "truth_onset": 4.713793103448276,
+    "gnn_onset": 4.5793103448275865,
+    "mean_abs_diff_active": 0.019,
+    "gnn_floor_extinct": 0.031
+  },
+  {
+    "model": "metasir_ba",
+    "branch": "absorbing",
+    "truth_onset": 1.0424137931034483,
+    "gnn_onset": 1.2144827586206897,
+    "mean_abs_diff_active": 0.008,
+    "gnn_floor_extinct": 0.0
+  },
+  {
+    "model": "metasir_er",
+    "branch": "absorbing",
+    "truth_onset": 1.0424137931034483,
+    "gnn_onset": 1.386551724137931,
+    "mean_abs_diff_active": 0.038,
+    "gnn_floor_extinct": 0.0
+  }
+]
