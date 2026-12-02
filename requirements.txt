@@ -1,0 +1,17 @@
+# Python 3.11+ (developed and run with 3.12).  Everything runs on the CPU.
+# Install:  python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+#           (CPU-only torch is enough:  pip install torch --index-url https://download.pytorch.org/whl/cpu)
+
+# used by the five notebooks
+torch>=2.2            # tested with 2.15
+numpy>=1.26           # tested with 2.5
+scipy>=1.11           # gaussian_kde for the metapopulation importance weights (Eq. 17)
+networkx>=3.2         # Barabási–Albert generator and the Spain mobility network
+pandas>=2.1           # COVID raw files (notebook 05)
+matplotlib>=3.8       # all figures
+
+# to open and run the notebooks
+jupyter>=1.0
+ipykernel>=6.29
+nbconvert>=7.0        # optional: run a notebook from the command line
+                      #   jupyter nbconvert --to notebook --execute --inplace 01_data_and_dynamics.ipynb
